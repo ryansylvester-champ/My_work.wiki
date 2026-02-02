@@ -12,3 +12,18 @@ No further questions seen on lab
 
 In this lab, we installed Wireshark and used the command prompt to ping the default gateway in order to use Wireshark to analyze the packets. Of which we obtained both destination and source MAC addresses.
 
+I found that using ipconfig /all and ping were vital commands to complete this lab. Especially using the command "ping www.timeslive.co.za", which taught me that I don't necessarily need to put an IP address to ping and can use a site as the destination address for the ping. 
+
+I did not run into any major issues with this lab. Maybe some spelling mistakes in the command prompt, but nothing notable to report.
+
+Questions for the lab,
+
+Question: What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?
+
+<img width="986" height="513" alt="image" src="https://github.com/user-attachments/assets/d81979ce-c510-4ba0-aaa0-24d3b1f29ca5" />
+
+The image above shows the Mac address being: 
+
+<img width="1005" height="749" alt="image" src="https://github.com/user-attachments/assets/87404d92-1e76-4e58-8e97-ba8b38023eb1" />
+
+
