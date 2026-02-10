@@ -22,8 +22,17 @@ Question: What is the MAC address of your workstation's NIC? What is the MAC add
 
 <img width="986" height="513" alt="image" src="https://github.com/user-attachments/assets/d81979ce-c510-4ba0-aaa0-24d3b1f29ca5" />
 
-The image above shows the Mac address being: 
-
 <img width="1005" height="749" alt="image" src="https://github.com/user-attachments/assets/87404d92-1e76-4e58-8e97-ba8b38023eb1" />
+
+The image above shows the MAC address for the default gateway being: 52:55:0a:00:02:02
+
+And it also shows the Mac address for the workstation, which is: 08:00:27:9A:0E:94
+
+<img width="1030" height="776" alt="Screenshot 2026-02-02 140232" src="https://github.com/user-attachments/assets/04b898b8-2d57-47c8-8b7a-1dc19af58ff2" />
+
+Compare the source/destination MAC address with the MAC addresses captured above. Are they the same or different? Discuss why they are the same or different.
+
+They are different from one of the MAC addresses
+
 
 
