@@ -36,7 +36,9 @@ Compare the source/destination MAC address with the MAC addresses captured above
 
 The source and destination MAC addresses are the same as those captured previously, but swapped. This is because the ping traffic is occurring within the same LAN, meaning even when pinging an external IP, the request will have to go through the gateway and not the remote servers, because MAC addresses only function on the same LAN. 
 
-## Lab 3: 
+## Lab 3: ARP Observation
+
+
 
 
 
