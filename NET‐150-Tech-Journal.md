@@ -32,7 +32,9 @@ And it also shows the Mac address for the workstation, which is: 08:00:27:9A:0E:
 
 Compare the source/destination MAC address with the MAC addresses captured above. Are they the same or different? Discuss why they are the same or different.
 
-They are different from one of the MAC addresses
+They are the same 
+
+## Lab 3: 
 
 
 
