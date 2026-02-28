@@ -32,7 +32,9 @@ And it also shows the Mac address for the workstation, which is: 08:00:27:9A:0E:
 
 Compare the source/destination MAC address with the MAC addresses captured above. Are they the same or different? Discuss why they are the same or different.
 
-They are the same 
+<img width="1030" height="776" alt="image" src="https://github.com/user-attachments/assets/a7171eb8-9fea-4dfa-ae4f-a122d727fbc7" />
+
+The source and destination MAC addresses are the same as those captured previously, but swapped. This is because the ping traffic is occurring within the same LAN, meaning even when pinging an external IP, the request will have to go through the gateway and not the remote servers, because MAC addresses only function on the same LAN. 
 
 ## Lab 3: 
 
