@@ -36,9 +36,22 @@ Compare the source/destination MAC address with the MAC addresses captured above
 
 The source and destination MAC addresses are the same as those captured previously, but swapped. This is because the ping traffic is occurring within the same LAN, meaning even when pinging an external IP, the request will have to go through the gateway and not the remote servers, because MAC addresses only function on the same LAN. 
 
-## Lab 3: ARP Observation
+## Lab 3-1: ARP Observation
 
+## Lab 3-2: Exploring Broadcast Domains
 
+Deliverable 1: <img width="1071" height="806" alt="Screenshot 2026-03-01 205637" src="https://github.com/user-attachments/assets/34a9b16e-bdd8-4850-8198-f48a4077851e" />
+
+What is the source MAC address? What is the destination MAC address?
+
+Source MAC: 52:55:0a:00:02:02
+Destination MAC: 08:00:27:9a:0e:94
+
+Does the source MAC address look familiar from prior labs? Do you think it is the Google Server's MAC address?
+
+Yes, the MAC addresses look familiar from the prior labs, as ping traffic occurs within the same LAN. Thus, I do not think that is Google Server's MAC address. As we know, the Destination MAC is the gateway's MAC address.
+
+Deliverable 2: 
 
 
 
