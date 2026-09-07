@@ -5,3 +5,22 @@ Setup link to environment setup without revisions: https://docs.google.com/docum
 All steps leading to the setup of pfSense in the Windows GUI have been verified and work.
 
 Revisions: 
+
+<img width="614" height="516" alt="{05F7E8C2-7B9B-4D7F-AC7B-AC57E4362EF4}" src="https://github.com/user-attachments/assets/a528f13d-92b0-48af-acb3-f1d04669e994" />
+Use the same password you used when logging into the PfSense console.
+
+The following are screens where you need to change the default.
+Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+System Wizard: General Information
+Hostname: fw1-yourfirstname
+Domain: yourfirstname.local
+Primary DNS: 8.8.8.8
+**Change: add another (secondary) DNS server: 1.1.1.1 (This may need to be done after the wizard is completed)**
+System Wizard:  Configure WAN Interface
+RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+System / User Manager:  Set Root Password
+Up to you. If you set it, then you need to remember it!
+**Change: After using the setup wizard follow additional steps**
+**Change: Make sure DNS resolver is enabled**
+**Change: In Status section within pfSense GUI the DNS resolver settings can be changed**
+**Change: Please Enable forwarding mode within the DNS resolver settings**
