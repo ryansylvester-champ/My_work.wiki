@@ -7,6 +7,7 @@ All steps leading to the setup of pfSense in the Windows GUI have been verified 
 Revisions: 
 
 <img width="614" height="516" alt="{05F7E8C2-7B9B-4D7F-AC7B-AC57E4362EF4}" src="https://github.com/user-attachments/assets/a528f13d-92b0-48af-acb3-f1d04669e994" />
+
 Use the same password you used when logging into the PfSense console.
 
 The following are screens where you need to change the default.
