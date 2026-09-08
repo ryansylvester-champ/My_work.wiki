@@ -50,7 +50,11 @@ Up to you. If you set it, then you need to remember it!
 Setup link without revisions to Lab 02: 
 https://docs.google.com/document/d/1PMaBX87C5UsHKh2UpCz3HjVYSaGoJ4-EZY6ApTG_SGk/edit?usp=sharing
 
-Revisions:
+No major revisions were needed within this lab
+
+**I had one issue occur in the lab regarding the PTR records when attempting to set them up and refreshing DNS Manager within the created reverse lookup zone. I fixed this by manually creating the records, ensuring I had the correct IPs for fw01 and ad01.**
+
+
 
 
 
