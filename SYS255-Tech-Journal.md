@@ -41,3 +41,8 @@ Up to you. If you set it, then you need to remember it!
 **Change: In Status section within pfSense GUI the DNS resolver settings can be changed**
 
 **Change: Please Enable forwarding mode within the DNS resolver settings**
+
+## Lab 02 | DNS + ADDS Role
+
+Setup link without revisions to Lab 02: https://docs.google.com/document/d/1PMaBX87C5UsHKh2UpCz3HjVYSaGoJ4-EZY6ApTG_SGk/edit?usp=sharing
+
