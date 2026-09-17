@@ -54,6 +54,11 @@ No major revisions were needed within this lab
 
 **I had one issue occur in the lab regarding the PTR records when attempting to set them up and refreshing DNS Manager within the created reverse lookup zone. I fixed this by manually creating the records, ensuring I had the correct IPs for fw01 and ad01.**
 
+## Lab 01 | Lab 03 - Linux
+
+Setup  link without revisions to Lab 03: 
+https://docs.google.com/document/d/1u9LO1_F-x0SPVf8MkWTx9fLTWQTzuaPpvvy55Ptgq44/edit?usp=sharing
+
 
 
 
