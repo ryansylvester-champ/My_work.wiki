@@ -56,8 +56,17 @@ No major revisions were needed within this lab
 
 ## Lab 03 | Lab 03 - Linux
 
-Setup  link without revisions to Lab 03: 
+Setup link without revisions to Lab 03: 
 https://docs.google.com/document/d/1u9LO1_F-x0SPVf8MkWTx9fLTWQTzuaPpvvy55Ptgq44/edit?usp=sharing
+
+**Work in progress!**
+
+##Lab 04 | DHCP
+
+Setup link without revisions to Lab 04:
+https://docs.google.com/document/d/1AOOrpHuVfr6-MCAAcZeBo_mzW1FA5hODTvDIKxgVigs/edit?usp=sharing
+
+**Work in progress**
 
 
 
