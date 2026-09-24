@@ -1,7 +1,6 @@
 ## SYS255 Techjournal
 
-
-### Lab 01 | Environment Setup
+## Lab 01 | Environment Setup
 
 Setup link to the environment setup without revisions: https://docs.google.com/document/d/1eSj07HNVOPBqB_VniWFFeY2z1ygoeIft98419GKy8EQ/edit?tab=t.0#heading=h.23gysb7e448l
 
@@ -48,7 +47,7 @@ Up to you. If you set it, then you need to remember it!
 
 **Change: Please Enable forwarding mode within the DNS resolver settings**
 
-### Lab 02 | DNS + ADDS Role
+## Lab 02 | DNS + ADDS Role
 
 Setup link without revisions to Lab 02: 
 https://docs.google.com/document/d/1PMaBX87C5UsHKh2UpCz3HjVYSaGoJ4-EZY6ApTG_SGk/edit?usp=sharing
@@ -64,15 +63,39 @@ https://docs.google.com/document/d/1u9LO1_F-x0SPVf8MkWTx9fLTWQTzuaPpvvy55Ptgq44/
 
 **Work in progress!**
 
-### Lab 04 | DHCP
+## Lab 04 | DHCP
 
 Setup link without revisions to Lab 04:
 https://docs.google.com/document/d/1AOOrpHuVfr6-MCAAcZeBo_mzW1FA5hODTvDIKxgVigs/edit?usp=sharing
 
 **Work in progress**
 
-### Securing SSH
+## Securing SSH
 
+**To secure SSH for remote root access on Rocky**
+
+- Open AD01 VM and open Putty
+
+- Connect to dhcp01 with Putty
+
+- Log into user (My case would be "ryan")
+
+- Run sudo nano /etc/ssh/sshd_config
+
+- In the file find PermitRootLogin
+
+- Remove the hashtag '#' and replace 'prohibit-password' to 'no'
+
+- Save the config by ^X and saving the file with 'y'
+
+- Next use the command 'grep -ri permitrootlogin /etc/ssh/sshd_config /etc/ssh/sshd_config.d/'
+-- This verifies for drops in overrides
+
+- If the output is a yes change it to no
+
+- Then use 'sudo systemctl restart sshd'
+
+- Try logging in as root after
 
 
 
