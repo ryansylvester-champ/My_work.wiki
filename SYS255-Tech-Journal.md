@@ -89,7 +89,8 @@ https://docs.google.com/document/d/1AOOrpHuVfr6-MCAAcZeBo_mzW1FA5hODTvDIKxgVigs/
 - Save the config by ^X and saving the file with 'y'
 
 - Next use the command 'grep -ri permitrootlogin /etc/ssh/sshd_config /etc/ssh/sshd_config.d/'
--- This verifies for drops in overrides
+
+This verifies for drops in overrides
 
 - If the output is a yes change it to no
 
