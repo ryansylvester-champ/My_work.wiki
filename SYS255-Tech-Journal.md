@@ -1,4 +1,7 @@
-## Lab 01 | Environment Setup
+## SYS255 Techjournal
+
+
+### Lab 01 | Environment Setup
 
 Setup link to the environment setup without revisions: https://docs.google.com/document/d/1eSj07HNVOPBqB_VniWFFeY2z1ygoeIft98419GKy8EQ/edit?tab=t.0#heading=h.23gysb7e448l
 
@@ -45,7 +48,7 @@ Up to you. If you set it, then you need to remember it!
 
 **Change: Please Enable forwarding mode within the DNS resolver settings**
 
-## Lab 02 | DNS + ADDS Role
+### Lab 02 | DNS + ADDS Role
 
 Setup link without revisions to Lab 02: 
 https://docs.google.com/document/d/1PMaBX87C5UsHKh2UpCz3HjVYSaGoJ4-EZY6ApTG_SGk/edit?usp=sharing
@@ -54,19 +57,21 @@ No major revisions were needed within this lab
 
 **I had one issue occur in the lab regarding the PTR records when attempting to set them up and refreshing DNS Manager within the created reverse lookup zone. I fixed this by manually creating the records, ensuring I had the correct IPs for fw01 and ad01.**
 
-## Lab 03 | Lab 03 - Linux
+### Lab 03 | Lab 03 - Linux
 
 Setup link without revisions to Lab 03: 
 https://docs.google.com/document/d/1u9LO1_F-x0SPVf8MkWTx9fLTWQTzuaPpvvy55Ptgq44/edit?usp=sharing
 
 **Work in progress!**
 
-## Lab 04 | DHCP
+### Lab 04 | DHCP
 
 Setup link without revisions to Lab 04:
 https://docs.google.com/document/d/1AOOrpHuVfr6-MCAAcZeBo_mzW1FA5hODTvDIKxgVigs/edit?usp=sharing
 
 **Work in progress**
+
+### Securing SSH
 
 
 
