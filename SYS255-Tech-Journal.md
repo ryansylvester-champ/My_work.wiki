@@ -61,7 +61,7 @@ https://docs.google.com/document/d/1u9LO1_F-x0SPVf8MkWTx9fLTWQTzuaPpvvy55Ptgq44/
 
 **Work in progress!**
 
-##Lab 04 | DHCP
+## Lab 04 | DHCP
 
 Setup link without revisions to Lab 04:
 https://docs.google.com/document/d/1AOOrpHuVfr6-MCAAcZeBo_mzW1FA5hODTvDIKxgVigs/edit?usp=sharing
