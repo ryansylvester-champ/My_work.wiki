@@ -98,6 +98,13 @@ This verifies for drops in overrides
 
 - Try logging in as root after
 
+## WeekLab 5 | ADDS and Group Policy
+
+Setup link without revision to Lab05:
+https://docs.google.com/document/d/1gfs-4Md2Gofw5dHeazDz67lo_tKT1wWV6wZaCgIGsXY/edit?tab=t.0
+
+**Work in progress**
+
 
 
 
