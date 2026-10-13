@@ -105,6 +105,11 @@ https://docs.google.com/document/d/1gfs-4Md2Gofw5dHeazDz67lo_tKT1wWV6wZaCgIGsXY/
 
 **Work in progress**
 
+## Lab 06 - Lab Server Core & Remote Administrator Tools
 
+Setup link without revisions to Lab06:
+https://docs.google.com/document/d/1Q3wM4evG6nTuTMh3jGMPYa4qeb-D57LxxMY2Hk9rL24/edit?usp=sharing
+
+**Work in progress**
 
 
