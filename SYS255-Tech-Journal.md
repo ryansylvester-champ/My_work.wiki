@@ -112,4 +112,15 @@ https://docs.google.com/document/d/1Q3wM4evG6nTuTMh3jGMPYa4qeb-D57LxxMY2Hk9rL24/
 
 **Work in progress**
 
+## Apache Lab 
+
+Setup link without revisions to Apache Lab: 
+https://docs.google.com/document/d/1DiUCe3i7K7S70K37vuM7lvb3iTzCGoLkMUxqGwKzjDc/edit?tab=t.0#heading=h.mltp8un1pkbu
+
+**Work in progress**
+
+## Linux domain join
+
+**Work in progress**
+
 
